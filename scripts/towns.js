@@ -324,7 +324,7 @@ async function loadTowns(season) {
 
       if (document.getElementById("toggleRange1").checked) {
         L.circle([markerY, markerX], {
-          radius: 50 / 4,
+          radius: 40 / 4,
           fill: false,
           color: "#00DDFFFF",
           weight: 1,
@@ -333,7 +333,7 @@ async function loadTowns(season) {
       }
       if (document.getElementById("toggleRange2").checked) {
         L.circle([markerY, markerX], {
-          radius: 80 / 4,
+          radius: 70 / 4,
           fill: false,
           color: "#FFF200FF",
           weight: 1,
@@ -342,9 +342,18 @@ async function loadTowns(season) {
       }
       if (document.getElementById("toggleRange3").checked) {
         L.circle([markerY, markerX], {
-          radius: 110 / 4,
+          radius: 100 / 4,
           fill: false,
           color: "#FF0000",
+          weight: 1,
+          opacity: 0.5,
+        }).addTo(map);
+      }
+      if (document.getElementById("toggleRange4").checked) {
+        L.circle([markerY, markerX], {
+          radius: 100 / 4,
+          fill: false,
+          color: "#FF00DD",
           weight: 1,
           opacity: 0.5,
         }).addTo(map);
