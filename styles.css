@@ -231,3 +231,8 @@ a:active {
 .grayscale {
   filter: grayscale(100%);
 }
+
+.popupTownStats {
+  max-height: 600px;
+  overflow-y: auto;
+}

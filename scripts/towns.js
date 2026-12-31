@@ -139,7 +139,7 @@ async function loadTowns(season) {
             : tooltipText
         ] || null;
 
-      let statsStr = "";
+      let statsStr = `<div class="popupTownStats">`;
 
       const townName = tooltipText;
       const location = `X=${town.location.x}, Y=${town.location.y}`;
@@ -286,6 +286,9 @@ async function loadTowns(season) {
           }
         });
       }
+
+      // close the popup div
+      statsStr += "</div>";
 
       var tmpmarker = L.marker([markerY, markerX], {
         icon: icon,
