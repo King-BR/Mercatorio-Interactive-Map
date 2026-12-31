@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "86103207",
+    "name": "Aviiere",
+    "location": {
+      "x": 861,
+      "y": 3207
+    },
+    "region": 2215,
+    "capital": false
+  },
+  {
+    "id": "95703093",
+    "name": "Comange",
+    "location": {
+      "x": 957,
+      "y": 3093
+    },
+    "region": 2221,
+    "capital": false
+  },
+  {
+    "id": "109703070",
+    "name": "Blangnan",
+    "location": {
+      "x": 1097,
+      "y": 3070
+    },
+    "region": 2215,
+    "capital": false
+  },
+  {
+    "id": "116602937",
+    "name": "Toulcyr",
+    "location": {
+      "x": 1166,
+      "y": 2937
+    },
+    "region": 2215,
+    "capital": false
+  },
+  {
+    "id": "124203144",
+    "name": "Montdjon",
+    "location": {
+      "x": 1242,
+      "y": 3144
+    },
+    "region": 2215,
+    "capital": false
+  },
+  {
+    "id": "127802795",
+    "name": "Toquevais",
+    "location": {
+      "x": 1278,
+      "y": 2795
+    },
+    "region": 2215,
+    "capital": false
+  },
+  {
+    "id": "137403263",
+    "name": "Chatmiens",
+    "location": {
+      "x": 1374,
+      "y": 3263
+    },
+    "region": 2215,
+    "capital": false
+  },
+  {
+    "id": "142502960",
+    "name": "Sotteay",
+    "location": {
+      "x": 1425,
+      "y": 2960
+    },
+    "region": 2215,
+    "capital": false
+  },
+  {
+    "id": "144202729",
+    "name": "Pontfort",
+    "location": {
+      "x": 1442,
+      "y": 2729
+    },
+    "region": 2221,
+    "capital": false
+  },
+  {
+    "id": "149002604",
+    "name": "Fontdjon",
+    "location": {
+      "x": 1490,
+      "y": 2604
+    },
+    "region": 2221,
+    "capital": false
+  },
+  {
+    "id": "150702833",
+    "name": "Clairval",
+    "location": {
+      "x": 1507,
+      "y": 2833
+    },
+    "region": 2221,
+    "capital": false
+  },
+  {
+    "id": "153103193",
+    "name": "Etallchâtel",
+    "location": {
+      "x": 1531,
+      "y": 3193
+    },
+    "region": 2183,
+    "capital": true
+  },
+  {
+    "id": "155403341",
+    "name": "Charfranche",
+    "location": {
+      "x": 1554,
+      "y": 3341
+    },
+    "region": 2183,
+    "capital": false
+  },
+  {
+    "id": "158603018",
+    "name": "Becrique",
+    "location": {
+      "x": 1586,
+      "y": 3018
+    },
+    "region": 2215,
+    "capital": true
+  },
+  {
+    "id": "159902701",
+    "name": "Toquearlier",
+    "location": {
+      "x": 1599,
+      "y": 2701
+    },
+    "region": 2221,
+    "capital": false
+  },
+  {
+    "id": "160502517",
+    "name": "Vauxclives",
+    "location": {
+      "x": 1605,
+      "y": 2517
+    },
+    "region": 2221,
+    "capital": true
+  },
+  {
+    "id": "162602846",
+    "name": "Comfort",
+    "location": {
+      "x": 1626,
+      "y": 2846
+    },
+    "region": 2171,
+    "capital": false
+  },
+  {
+    "id": "170603207",
+    "name": "Valpont",
+    "location": {
+      "x": 1706,
+      "y": 3207
+    },
+    "region": 2171,
+    "capital": false
+  },
+  {
+    "id": "173102990",
+    "name": "Pontllier",
+    "location": {
+      "x": 1731,
+      "y": 2990
+    },
+    "region": 2171,
+    "capital": false
+  },
+  {
+    "id": "175202516",
+    "name": "Chateauville",
+    "location": {
+      "x": 1752,
+      "y": 2516
+    },
+    "region": 2171,
+    "capital": true
+  },
+  {
+    "id": "176702685",
+    "name": "Neueuil",
+    "location": {
+      "x": 1767,
+      "y": 2685
+    },
+    "region": 2171,
+    "capital": false
+  },
+  {
+    "id": "189202771",
+    "name": "Montpellier",
+    "location": {
+      "x": 1892,
+      "y": 2771
+    },
+    "region": 2171,
+    "capital": false
+  },
+  {
+    "id": "190903348",
+    "name": "Surdjon",
+    "location": {
+      "x": 1909,
+      "y": 3348
+    },
+    "region": 2171,
+    "capital": false
+  },
+  {
+    "id": "192003118",
+    "name": "Claiclives",
+    "location": {
+      "x": 1920,
+      "y": 3118
+    },
+    "region": 2171,
+    "capital": false
+  },
+  {
+    "id": "196302933",
+    "name": "Lauiere",
+    "location": {
+      "x": 1963,
+      "y": 2933
+    },
+    "region": 2171,
+    "capital": false
+  },
+  {
+    "id": "197303517",
+    "name": "Reiloup",
+    "location": {
+      "x": 1973,
+      "y": 3517
+    },
+    "region": 2183,
+    "capital": false
+  },
+  {
+    "id": "199902051",
+    "name": "Brucourt",
+    "location": {
+      "x": 1999,
+      "y": 2051
+    },
+    "region": 2181,
+    "capital": false
+  },
+  {
+    "id": "201103238",
+    "name": "Chaille",
+    "location": {
+      "x": 2011,
+      "y": 3238
+    },
+    "region": 2171,
+    "capital": false
+  },
+  {
+    "id": "213402057",
+    "name": "Claires",
+    "location": {
+      "x": 2134,
+      "y": 2057
+    },
+    "region": 2181,
+    "capital": false
+  },
+  {
+    "id": "216201915",
+    "name": "Hohenborn",
+    "location": {
+      "x": 2162,
+      "y": 1915
+    },
+    "region": 2181,
+    "capital": false
+  },
+  {
+    "id": "218103437",
+    "name": "Toulris",
+    "location": {
+      "x": 2181,
+      "y": 3437
+    },
+    "region": 2183,
+    "capital": false
+  },
+  {
+    "id": "227101828",
+    "name": "Eichburg",
+    "location": {
+      "x": 2271,
+      "y": 1828
+    },
+    "region": 2181,
+    "capital": false
+  },
+  {
+    "id": "230803517",
+    "name": "Toqueaen",
+    "location": {
+      "x": 2308,
+      "y": 3517
+    },
+    "region": 2183,
+    "capital": false
+  },
+  {
+    "id": "234401706",
+    "name": "Magdehaven",
+    "location": {
+      "x": 2344,
+      "y": 1706
+    },
+    "region": 2181,
+    "capital": true
+  },
+  {
+    "id": "238203316",
+    "name": "Rochetot",
+    "location": {
+      "x": 2382,
+      "y": 3316
+    },
+    "region": 2183,
+    "capital": false
+  },
+  {
+    "id": "244501800",
+    "name": "Gorlitzfels",
+    "location": {
+      "x": 2445,
+      "y": 1800
+    },
+    "region": 2181,
+    "capital": false
+  },
+  {
+    "id": "248203178",
+    "name": "Toulvau",
+    "location": {
+      "x": 2482,
+      "y": 3178
+    },
+    "region": 2185,
+    "capital": false
+  },
+  {
+    "id": "251303440",
+    "name": "Courille",
+    "location": {
+      "x": 2513,
+      "y": 3440
+    },
+    "region": 2185,
+    "capital": true
+  },
+  {
+    "id": "256001530",
+    "name": "Wolfsfeld",
+    "location": {
+      "x": 2560,
+      "y": 1530
+    },
+    "region": 2177,
+    "capital": true
+  },
+  {
+    "id": "257501837",
+    "name": "Hannostock",
+    "location": {
+      "x": 2575,
+      "y": 1837
+    },
+    "region": 2177,
+    "capital": false
+  },
+  {
+    "id": "262303236",
+    "name": "Belloup",
+    "location": {
+      "x": 2623,
+      "y": 3236
+    },
+    "region": 2185,
+    "capital": false
+  },
+  {
+    "id": "262701648",
+    "name": "Grafenau",
+    "location": {
+      "x": 2627,
+      "y": 1648
+    },
+    "region": 2177,
+    "capital": false
+  },
+  {
+    "id": "265701393",
+    "name": "Düsseleck",
+    "location": {
+      "x": 2657,
+      "y": 1393
+    },
+    "region": 2177,
+    "capital": false
+  },
+  {
+    "id": "266603398",
+    "name": "Charley",
+    "location": {
+      "x": 2666,
+      "y": 3398
+    },
+    "region": 2185,
+    "capital": false
+  },
+  {
+    "id": "269801518",
+    "name": "Großhem",
+    "location": {
+      "x": 2698,
+      "y": 1518
+    },
+    "region": 2177,
+    "capital": false
+  },
+  {
+    "id": "270701781",
+    "name": "Grosbronn",
+    "location": {
+      "x": 2707,
+      "y": 1781
+    },
+    "region": 2197,
+    "capital": false
+  },
+  {
+    "id": "274203579",
+    "name": "Dobvere",
+    "location": {
+      "x": 2742,
+      "y": 3579
+    },
+    "region": 2185,
+    "capital": false
+  },
+  {
+    "id": "276301331",
+    "name": "Griesroth",
+    "location": {
+      "x": 2763,
+      "y": 1331
+    },
+    "region": 2177,
+    "capital": false
+  },
+  {
+    "id": "277201620",
+    "name": "Leipwerder",
+    "location": {
+      "x": 2772,
+      "y": 1620
+    },
+    "region": 2197,
+    "capital": false
+  },
+  {
+    "id": "280303260",
+    "name": "Boiscourt",
+    "location": {
+      "x": 2803,
+      "y": 3260
+    },
+    "region": 2185,
+    "capital": false
+  },
+  {
+    "id": "283301490",
+    "name": "Hannhof",
+    "location": {
+      "x": 2833,
+      "y": 1490
+    },
+    "region": 2197,
+    "capital": false
+  },
+  {
+    "id": "285003474",
+    "name": "Jellinn",
+    "location": {
+      "x": 2850,
+      "y": 3474
+    },
+    "region": 2185,
+    "capital": false
+  },
+  {
+    "id": "292101146",
+    "name": "Grafenstadt",
+    "location": {
+      "x": 2921,
+      "y": 1146
+    },
+    "region": 2197,
+    "capital": false
+  },
+  {
+    "id": "292301302",
+    "name": "Arnsbergheim",
+    "location": {
+      "x": 2923,
+      "y": 1302
+    },
+    "region": 2197,
+    "capital": false
+  },
+  {
+    "id": "296401607",
+    "name": "Hannoow",
+    "location": {
+      "x": 2964,
+      "y": 1607
+    },
+    "region": 2197,
+    "capital": false
+  },
+  {
+    "id": "301601464",
+    "name": "Karlwiese",
+    "location": {
+      "x": 3016,
+      "y": 1464
+    },
+    "region": 2197,
+    "capital": false
+  },
+  {
+    "id": "308701720",
+    "name": "Potsaue",
+    "location": {
+      "x": 3087,
+      "y": 1720
+    },
+    "region": 2197,
+    "capital": false
+  },
+  {
+    "id": "309701001",
+    "name": "Gunnping",
+    "location": {
+      "x": 3097,
+      "y": 1001
+    },
+    "region": 2211,
+    "capital": false
+  },
+  {
+    "id": "314101197",
+    "name": "Dusselleben",
+    "location": {
+      "x": 3141,
+      "y": 1197
+    },
+    "region": 2197,
+    "capital": true
+  },
+  {
+    "id": "316401473",
+    "name": "Frankdam",
+    "location": {
+      "x": 3164,
+      "y": 1473
+    },
+    "region": 2197,
+    "capital": false
+  },
+  {
+    "id": "319801872",
+    "name": "Høystein",
+    "location": {
+      "x": 3198,
+      "y": 1872
+    },
+    "region": 2211,
+    "capital": false
+  },
+  {
+    "id": "322300845",
+    "name": "Høgsklint",
+    "location": {
+      "x": 3223,
+      "y": 845
+    },
+    "region": 2211,
+    "capital": false
+  },
+  {
+    "id": "322501322",
+    "name": "Hemjaur",
+    "location": {
+      "x": 3225,
+      "y": 1322
+    },
+    "region": 2211,
+    "capital": false
+  },
+  {
+    "id": "323501680",
+    "name": "Dallunde",
+    "location": {
+      "x": 3235,
+      "y": 1680
+    },
+    "region": 2211,
+    "capital": false
+  },
+  {
+    "id": "324500999",
+    "name": "Holpoll",
+    "location": {
+      "x": 3245,
+      "y": 999
+    },
+    "region": 2211,
+    "capital": false
+  },
+  {
+    "id": "327601996",
+    "name": "Arnnger",
+    "location": {
+      "x": 3276,
+      "y": 1996
+    },
+    "region": 2199,
+    "capital": false
+  },
+  {
+    "id": "330701515",
+    "name": "Altvare",
+    "location": {
+      "x": 3307,
+      "y": 1515
+    },
+    "region": 2211,
+    "capital": false
+  },
+  {
+    "id": "332201128",
+    "name": "Hemmoki",
+    "location": {
+      "x": 3322,
+      "y": 1128
+    },
+    "region": 2211,
+    "capital": true
+  },
+  {
+    "id": "334801870",
+    "name": "Gotanger",
+    "location": {
+      "x": 3348,
+      "y": 1870
+    },
+    "region": 2199,
+    "capital": false
+  },
+  {
+    "id": "337301304",
+    "name": "Teitrmark",
+    "location": {
+      "x": 3373,
+      "y": 1304
+    },
+    "region": 2211,
+    "capital": false
+  },
+  {
+    "id": "340701738",
+    "name": "Augsfald",
+    "location": {
+      "x": 3407,
+      "y": 1738
+    },
+    "region": 2199,
+    "capital": false
+  },
+  {
+    "id": "343401594",
+    "name": "Arnsiegen",
+    "location": {
+      "x": 3434,
+      "y": 1594
+    },
+    "region": 2199,
+    "capital": false
+  },
+  {
+    "id": "343500752",
+    "name": "Herknoll",
+    "location": {
+      "x": 3435,
+      "y": 752
+    },
+    "region": 2219,
+    "capital": false
+  },
+  {
+    "id": "346701434",
+    "name": "Fargren",
+    "location": {
+      "x": 3467,
+      "y": 1434
+    },
+    "region": 2199,
+    "capital": true
+  },
+  {
+    "id": "349001127",
+    "name": "Engkløft",
+    "location": {
+      "x": 3490,
+      "y": 1127
+    },
+    "region": 2211,
+    "capital": false
+  },
+  {
+    "id": "352101292",
+    "name": "Svakløft",
+    "location": {
+      "x": 3521,
+      "y": 1292
+    },
+    "region": 2211,
+    "capital": false
+  },
+  {
+    "id": "353200635",
+    "name": "Guljord",
+    "location": {
+      "x": 3532,
+      "y": 635
+    },
+    "region": 2219,
+    "capital": false
+  },
+  {
+    "id": "354302577",
+    "name": "Charlefont",
+    "location": {
+      "x": 3543,
+      "y": 2577
+    },
+    "region": 2173,
+    "capital": false
+  },
+  {
+    "id": "356300842",
+    "name": "Geiringe",
+    "location": {
+      "x": 3563,
+      "y": 842
+    },
+    "region": 2219,
+    "capital": false
+  },
+  {
+    "id": "358001539",
+    "name": "Bolunde",
+    "location": {
+      "x": 3580,
+      "y": 1539
+    },
+    "region": 2199,
+    "capital": false
+  },
+  {
+    "id": "358502416",
+    "name": "Mulaerie",
+    "location": {
+      "x": 3585,
+      "y": 2416
+    },
+    "region": 2173,
+    "capital": false
+  },
+  {
+    "id": "360300503",
+    "name": "Sundskløft",
+    "location": {
+      "x": 3603,
+      "y": 503
+    },
+    "region": 2219,
+    "capital": false
+  },
+  {
+    "id": "362101825",
+    "name": "Brattruhe",
+    "location": {
+      "x": 3621,
+      "y": 1825
+    },
+    "region": 2199,
+    "capital": false
+  },
+  {
+    "id": "362402998",
+    "name": "Bialjandi",
+    "location": {
+      "x": 3624,
+      "y": 2998
+    },
+    "region": 2201,
+    "capital": false
+  },
+  {
+    "id": "362502704",
+    "name": "Beresrzek",
+    "location": {
+      "x": 3625,
+      "y": 2704
+    },
+    "region": 2173,
+    "capital": false
+  },
+  {
+    "id": "362603601",
+    "name": "Dolvere",
+    "location": {
+      "x": 3626,
+      "y": 3601
+    },
+    "region": 2201,
+    "capital": false
+  },
+  {
+    "id": "364403750",
+    "name": "Kedepeda",
+    "location": {
+      "x": 3644,
+      "y": 3750
+    },
+    "region": 2213,
+    "capital": false
+  },
+  {
+    "id": "366203421",
+    "name": "Krorzek",
+    "location": {
+      "x": 3662,
+      "y": 3421
+    },
+    "region": 2201,
+    "capital": false
+  },
+  {
+    "id": "366703895",
+    "name": "Konpils",
+    "location": {
+      "x": 3667,
+      "y": 3895
+    },
+    "region": 2213,
+    "capital": false
+  },
+  {
+    "id": "367900746",
+    "name": "Bilhaugen",
+    "location": {
+      "x": 3679,
+      "y": 746
+    },
+    "region": 2219,
+    "capital": true
+  },
+  {
+    "id": "368802855",
+    "name": "Ridroje",
+    "location": {
+      "x": 3688,
+      "y": 2855
+    },
+    "region": 2173,
+    "capital": false
+  },
+  {
+    "id": "371103116",
+    "name": "Korgava",
+    "location": {
+      "x": 3711,
+      "y": 3116
+    },
+    "region": 2201,
+    "capital": false
+  },
+  {
+    "id": "373301563",
+    "name": "Husmark",
+    "location": {
+      "x": 3733,
+      "y": 1563
+    },
+    "region": 2199,
+    "capital": false
+  },
+  {
+    "id": "374302362",
+    "name": "Rocherie",
+    "location": {
+      "x": 3743,
+      "y": 2362
+    },
+    "region": 2173,
+    "capital": true
+  },
+  {
+    "id": "376003534",
+    "name": "Boriska",
+    "location": {
+      "x": 3760,
+      "y": 3534
+    },
+    "region": 2213,
+    "capital": false
+  },
+  {
+    "id": "376700590",
+    "name": "Ingfald",
+    "location": {
+      "x": 3767,
+      "y": 590
+    },
+    "region": 2219,
+    "capital": false
+  },
+  {
+    "id": "377203827",
+    "name": "Kalanga",
+    "location": {
+      "x": 3772,
+      "y": 3827
+    },
+    "region": 2213,
+    "capital": false
+  },
+  {
+    "id": "377600922",
+    "name": "Holhals",
+    "location": {
+      "x": 3776,
+      "y": 922
+    },
+    "region": 2219,
+    "capital": false
+  },
+  {
+    "id": "379403683",
+    "name": "Berezovru",
+    "location": {
+      "x": 3794,
+      "y": 3683
+    },
+    "region": 2213,
+    "capital": true
+  },
+  {
+    "id": "380602144",
+    "name": "Chateauport",
+    "location": {
+      "x": 3806,
+      "y": 2144
+    },
+    "region": 2199,
+    "capital": false
+  },
+  {
+    "id": "382301722",
+    "name": "Geirberg",
+    "location": {
+      "x": 3823,
+      "y": 1722
+    },
+    "region": 2199,
+    "capital": false
+  },
+  {
+    "id": "385000784",
+    "name": "Fastberg",
+    "location": {
+      "x": 3850,
+      "y": 784
+    },
+    "region": 2219,
+    "capital": false
+  },
+  {
+    "id": "385403124",
+    "name": "Kovmerge",
+    "location": {
+      "x": 3854,
+      "y": 3124
+    },
+    "region": 2201,
+    "capital": false
+  },
+  {
+    "id": "386902559",
+    "name": "Bolesska",
+    "location": {
+      "x": 3869,
+      "y": 2559
+    },
+    "region": 2173,
+    "capital": false
+  },
+  {
+    "id": "387202723",
+    "name": "Kolpole",
+    "location": {
+      "x": 3872,
+      "y": 2723
+    },
+    "region": 2173,
+    "capital": false
+  },
+  {
+    "id": "388501993",
+    "name": "Blankenmen",
+    "location": {
+      "x": 3885,
+      "y": 1993
+    },
+    "region": 2199,
+    "capital": false
+  },
+  {
+    "id": "389001577",
+    "name": "Kilkmæl",
+    "location": {
+      "x": 3890,
+      "y": 1577
+    },
+    "region": 2199,
+    "capital": false
+  },
+  {
+    "id": "389502985",
+    "name": "Jelrzek",
+    "location": {
+      "x": 3895,
+      "y": 2985
+    },
+    "region": 2201,
+    "capital": true
+  },
+  {
+    "id": "389503397",
+    "name": "Bautene",
+    "location": {
+      "x": 3895,
+      "y": 3397
+    },
+    "region": 2201,
+    "capital": false
+  },
+  {
+    "id": "389503574",
+    "name": "Kuresnsk",
+    "location": {
+      "x": 3895,
+      "y": 3574
+    },
+    "region": 2213,
+    "capital": false
+  }
+]

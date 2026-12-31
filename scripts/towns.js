@@ -4,6 +4,9 @@ var townsLayer = null;
 var regions = null;
 var regionsById = new Map();
 
+const townRangeNew = [40, 70, 100, 120];
+const townRangeLegacy = [50, 80, 110]
+
 const townIcons = {
   capital: L.icon({
     iconUrl: "assets/capital_marker.png",

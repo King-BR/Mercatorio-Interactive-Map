@@ -26,7 +26,8 @@ function createFertilityOverlay(season) {
       fertilityPath = "./assets/fertility/v3/{z}/{x}/{y}.png";
       break;
     }
-    case "s8": {
+    case "s8":
+    case "s9": {
       fertilityPath = "./assets/fertility/v4/{z}/{x}/{y}.png";
       break;
     }

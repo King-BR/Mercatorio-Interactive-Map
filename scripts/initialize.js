@@ -1,4 +1,4 @@
-var currentSeason = "s8";
+var currentSeason = "s9";
 var map = null;
 var towns = [];
 var debug = false;

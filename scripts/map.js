@@ -36,7 +36,8 @@ async function initializeMap(season) {
       mapPath = "./assets/map/v3/{z}/{x}/{y}.png";
       break;
     }
-    case "s8": {
+    case "s8":
+    case "s9": {
       mapPath = "./assets/map/v4/{z}/{x}/{y}.png";
       break;
     }

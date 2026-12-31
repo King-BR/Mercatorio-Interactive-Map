@@ -11,13 +11,13 @@ var classes = [
   "mercantile",
 ];
 
-async function loadHeatmap(type, season = "s7") {
+async function loadHeatmap(type, season) {
   townsHouseholds = await getHouseholdData();
   heatmapLayer = null;
   heatData = [];
   let max = 0;
 
-  if (season !== "s7")
+  if (season !== "s8")
     return alert(`Heatmap data for ${season} is not available right now`);
 
   switch (type) {

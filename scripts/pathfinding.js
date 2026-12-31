@@ -47,6 +47,11 @@ var pathTypeFilters = [
 ];
 
 async function createPathfindingCheckboxes(season) {
+  if (season == "s9") {
+    alert("No pathfinding data for season 9 yet");
+    return;
+  }
+
   // create checkboxes for each transport type, being possible to select multiple transports at once
   var pathfindingCheckboxes = document.getElementById("pathfindingDiv");
   var masterLabel = document.createElement("label");
