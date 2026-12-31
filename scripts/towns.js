@@ -207,7 +207,7 @@ async function loadTowns(season) {
           "water",
         ];
 
-        if (!debugRanges) {
+        if (debug && !debugRanges) {
           console.log(`Ranges: ${Object.keys(townStats)}`);
           console.log(townStats);
           debugRanges = true;
