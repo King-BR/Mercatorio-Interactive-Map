@@ -5,7 +5,7 @@ var regions = null;
 var regionsById = new Map();
 
 const townRangeNew = [40, 70, 100, 120];
-const townRangeLegacy = [50, 80, 110]
+const townRangeLegacy = [50, 80, 110];
 
 const townIcons = {
   capital: L.icon({
@@ -44,6 +44,7 @@ async function loadTowns(season) {
     regions = null;
     regionsById.clear();
     occupiedResourcePlots = [];
+    let debugRanges = false;
 
     const townsJson = await fetchFromLocal(`assets/${season}/towns.json`);
     var townsData = null;
@@ -205,6 +206,12 @@ async function loadTowns(season) {
           "forest",
           "water",
         ];
+
+        if (!debugRanges) {
+          console.log(`Ranges: ${Object.keys(townStats)}`);
+          console.log(townStats);
+          debugRanges = true;
+        }
 
         // Iterate through each range and display resources and fertility in two columns
         Object.keys(townStats).forEach((range) => {
