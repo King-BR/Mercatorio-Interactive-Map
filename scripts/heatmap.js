@@ -17,7 +17,7 @@ async function loadHeatmap(type, season) {
   heatData = [];
   let max = 0;
 
-  if (season !== "s8")
+  if (season !== "s9")
     return alert(`Heatmap data for ${season} is not available right now`);
 
   switch (type) {
